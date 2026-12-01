@@ -1,6 +1,6 @@
 import React from 'react';
 import { Mail, MapPin, Phone } from 'lucide-react';
-import { ADDRESS, EMAIL, MAPS_URL, PHONE_DISPLAY, WHATSAPP_NUMBER } from '../data/hotel';
+import { ADDRESS, EMAIL, MAPS_URL, PHONE_DISPLAY, PHONE_LANDLINE, WHATSAPP_NUMBER } from '../data/hotel';
 
 export default function Footer() {
   return (
@@ -21,7 +21,8 @@ export default function Footer() {
             <h4>Contact & Adresse</h4>
             <div className="footer-links-col">
               <a href={MAPS_URL} target="_blank" rel="noopener noreferrer"><MapPin size={15} /> {ADDRESS}</a>
-              <a href={`tel:${PHONE_DISPLAY.replace(/\s/g, '')}`}><Phone size={15} /> {PHONE_DISPLAY}</a>
+              <a href={`tel:${PHONE_DISPLAY.replace(/\s/g, '')}`}><Phone size={15} /> {PHONE_DISPLAY} (WhatsApp)</a>
+              <a href={`tel:${PHONE_LANDLINE.replace(/\s/g, '')}`}><Phone size={15} /> {PHONE_LANDLINE} (Réception)</a>
               <a href={`mailto:${EMAIL}`}><Mail size={15} /> {EMAIL}</a>
             </div>
           </div>

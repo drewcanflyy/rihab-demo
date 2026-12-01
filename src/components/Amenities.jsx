@@ -25,7 +25,7 @@ export default function Amenities() {
             </div>
             <div className="price-demo" aria-hidden="true">
               <span>Tarif direct à partir de</span>
-              <strong>750 DH/nuit</strong>
+              <strong>550 DH/nuit</strong>
               <div>
                 <Check size={16} /> Parking & Wi-Fi inclus
               </div>
